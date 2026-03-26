@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Employee System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Employee Database</h1>
+  <button id="addBtn">Add Employee</button>
+</header>
+
+<div id="container">
+  <div id="employeeList"></div>
+
+  <div id="employeeDetails">
+    <h2>Employee Details</h2>
+    <div id="detailsContent">Click an employee</div>
+  </div>
+</div>
+<div id="formPopup" class="hidden">
+  <div class="formBox">
+    <h2>Add Employee</h2>
+
+    <input type="text" id="firstName" placeholder="First Name">
+    <input type="text" id="lastName" placeholder="Last Name">
+    <input type="email" id="email" placeholder="Email">
+    <input type="text" id="phone" placeholder="Phone">
+    <input type="text" id="salary" placeholder="Salary">
+    <input type="date" id="dob">
+
+    <button id="saveBtn">Save</button>
+    <button  id="closeBtn">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
